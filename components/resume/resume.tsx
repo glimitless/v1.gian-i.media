@@ -11,7 +11,7 @@ export default function Resume() {
           <h3>Gian-I Cambridge</h3>
           <h3>
             <a
-              href={mediaURL('resume/gc_resume-nov-2026-digital-3.pdf', 'pdf', true)}
+              href={mediaURL('resume/gc_resume_dec-2026-3.pdf', 'pdf', true)}
               download={true}
               className="text-link"
             >
@@ -22,7 +22,7 @@ export default function Resume() {
       </div>
       <div className='block-page-content-container variant-1'>
         <div>
-          <h2 className="block-header" >Objective</h2>
+          <h2 className="block-header">Objective</h2>
           <p>Designer and aspiring software engineer, carrying a graphic design practice into websites, interfaces, and interactive systems. Translates complex concepts into clear, human-centered visual systems and software, enhancing everyday interactions and improving understanding of science and technology.</p>
         </div>
         <ResumeBlock block={resumeBlocksJson.education} />
