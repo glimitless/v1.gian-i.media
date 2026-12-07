@@ -11,7 +11,7 @@ export default function Resume() {
           <h3>Gian-I Cambridge</h3>
           <h3>
             <a
-              href={mediaURL('resume/gc_resume_dec-2026-4.pdf', 'pdf', true)}
+              href={mediaURL('resume/gc_resume_dec-2026-5.pdf', 'pdf', true)}
               download={true}
               className="text-link"
             >
